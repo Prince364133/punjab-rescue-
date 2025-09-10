@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Punjab Flood Rescue Fund</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1524492449090-1a065f8f9e86?auto=format&fit=crop&w=1350&q=80') 
+        no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px 150px; /* Extra bottom padding for buttons */
+      position: relative;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      background: rgba(0,0,0,0.55);
+      z-index:0;
+    }
+
+    header h1, header p {
+      position: relative;
+      z-index:1;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin: 0 0 20px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background: #e63946;
+      color: #fff;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.1em;
+      cursor: pointer;
+      text-decoration: none;
+      margin: 10px;
+      display: inline-block;
+      animation: flash 1.5s infinite;
+    }
+
+    @keyframes flash {
+      0% { background: #e63946; }
+      50% { background: #ff595e; }
+      100% { background: #e63946; }
+    }
+
+    .donation-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap; /* Wrap buttons on small screens */
+      gap: 15px;
+      position: relative;
+      z-index:1;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2em;
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .impact-item {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .progress {
+      text-align: center;
+    }
+
+    .progress-bar {
+      background: #ddd;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 20px;
+      margin: 15px 0;
+    }
+
+    .progress-fill {
+      background: #2a9d8f;
+      width: 40%; /* Example progress */
+      height: 100%;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    footer a {
+      color: #ffb703;
+      text-decoration: none;
+    }
+
+    @media(max-width:768px) {
+      header h1 { font-size: 2em; }
+      header p { font-size: 1em; }
+      .btn { font-size: 1em; padding: 12px 20px; }
+      .donation-buttons {
+        flex-direction: column; /* Stack buttons vertically */
+        align-items: center;
+      }
+    }
+
+    @media(max-width:480px) {
+      header { padding: 80px 20px 130px; }
+      section { padding: 40px 15px; }
+      section h2 { font-size: 1.6em; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Every ₹9 Helps – Rebuild Hope for Punjab</h1>
+    <p>Join us in supporting families devastated by the August 2025 floods.</p>
+    <div class="donation-buttons">
+      <a class="btn" href="upi://pay?pa=monsterprince3641@ibl&pn=Punjab%20Rescue%20Fund&cu=INR&am=9">Donate ₹9</a>
+      <a class="btn" href="upi://pay?pa=monsterprince3641@ibl&pn=Punjab%20Rescue%20Fund&cu=INR&am=90">Donate ₹90</a>
+      <a class="btn" href="upi://pay?pa=monsterprince3641@ibl&pn=Punjab%20Rescue%20Fund&cu=INR&am=900">Donate ₹900</a>
+      <a class="btn" href="upi://pay?pa=monsterprince3641@ibl&pn=Punjab%20Rescue%20Fund&cu=INR">Custom Amount</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>How Your ₹9 Makes an Impact</h2>
+    <div class="impact-grid">
+      <div class="impact-item">💧 5 bottles of clean drinking water</div>
+      <div class="impact-item">🧼 Hygiene kit for one person</div>
+      <div class="impact-item">🍲 A hot meal for one person</div>
+      <div class="impact-item">🐄 Livestock fodder for a day</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why Donate?</h2>
+    <p>
+      Punjab’s worst floods since 1988 devastated over <strong>1,400 villages</strong> and 
+      submerged <strong>3.7 lakh acres</strong> of farmland. Over <strong>3.5 lakh residents</strong> 
+      are displaced. Crops and livelihoods are gone — relief is still urgently needed.  
+      Your small donation multiplies to deliver survival essentials.
+    </p>
+  </section>
+
+  <section class="progress">
+    <h2>Progress Tracker</h2>
+    <p>₹40,000 Raised of ₹1,00,000 Target</p>
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
+    </div>
+    <p>1200+ Families Supported</p>
+  </section>
+
+  <section>
+    <h2>About Us</h2>
+    <p>
+      We are the <strong>Punjab Flood Rescue Fund</strong> — a volunteer-driven initiative working 
+      with NGOs and local communities to provide emergency aid, food, shelter, 
+      and rebuilding support to flood-affected families.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Punjab Flood Rescue Fund | 
+       <a href="upi://pay?pa=monsterprince3641@ibl&pn=Punjab%20Rescue%20Fund&cu=INR">Donate Now</a></p>
+    <p>Contact Helpline: +91-XXXXXXXXXX</p>
+  </footer>
+</body>
+</html>
